@@ -19,3 +19,7 @@ I design systems with Hexagonal Architecture, Domain Driven Design (DDD), and mo
 **Testing & Delivery:** JUnit, Testcontainers, Playwright, Vitest, Pytest, Docker, GitHub Actions, Vercel, Firebase
 
 **Earlier work:** C++, ROS, OpenCV
+
+**Links**
+
+[Portfolio](https://jorgefernandes.web.app/landing) · [Concertos Aveiro & Coimbra](https://concertos-aveiro-coimbra.vercel.app/)
