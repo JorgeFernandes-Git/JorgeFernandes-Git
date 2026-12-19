@@ -1,13 +1,21 @@
 # Jorge Fernandes
 
-Software engineer based in Portugal, building full-stack applications with Java, Spring Boot, Angular and TypeScript.
+Software engineer based in Portugal, building full stack web applications, backend systems, and interactive 3D and AI powered tools.
 
-I started out in robotics and automation, working on industrial robot programming, computer vision, ROS and multi-sensor calibration. Today I focus on backend architecture and web applications: modular Spring Boot services, real-time communication over WebSocket, PostgreSQL, and Angular frontends tested end to end with Playwright.
+I started out in robotics and industrial automation, working with computer vision, ROS, and multi sensor calibration. Today I focus on backend architecture, web applications, and applied ML pipelines using Spring Boot, PostgreSQL, Supabase, Python, Angular, and Three.js.
 
-I care about clear domain boundaries, code that is easy to change, and tests that catch real problems.
+I design systems with Hexagonal Architecture, Domain Driven Design (DDD), and modular monolith boundaries, following Spec Driven Development (SDD), ADRs, and AI assisted engineering workflows backed by automated tests.
 
 **Stack**
-- Backend: Java, Spring Boot, Spring Modulith, Spring Security, PostgreSQL
-- Frontend: Angular, TypeScript, Three.js
-- Testing: JUnit, Playwright
-- Earlier work: Python, C++, ROS, OpenCV, MATLAB
+
+**Architecture & Practices:** Hexagonal Architecture, DDD, Modular Monoliths, ADRs, SDD, AI assisted workflows
+
+**Backend & Data:** Java, Spring Boot, Spring Modulith, Spring Security, PostgreSQL (`pgvector`, RLS, Flyway), Supabase, WebSocket, STOMP
+
+**Frontend & 3D:** Angular (Signals, SSR), TypeScript, Tailwind CSS, Angular Material, Three.js
+
+**Python & ML:** Python, FastAPI, PyTorch, ONNX Runtime, computer vision pipelines
+
+**Testing & Delivery:** JUnit, Testcontainers, Playwright, Vitest, Pytest, Docker, GitHub Actions, Vercel, Firebase
+
+**Earlier work:** C++, ROS, OpenCV
