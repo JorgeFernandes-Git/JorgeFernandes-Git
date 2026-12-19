@@ -1,5 +1,8 @@
 # Jorge Fernandes
 
+[Personal Web Site](https://jorgefernandes.web.app/landing)<br>
+[Palco AV/CB](https://concertos-aveiro-coimbra.vercel.app/)
+
 Software engineer based in Portugal, building full stack web applications, backend systems, and interactive 3D and AI powered tools.
 
 I started out in robotics and industrial automation, working with computer vision, ROS, and multi sensor calibration. Today I focus on backend architecture, web applications, and applied ML pipelines using Spring Boot, PostgreSQL, Supabase, Python, Angular, and Three.js.
@@ -19,9 +22,3 @@ I design systems with Hexagonal Architecture, Domain Driven Design (DDD), and mo
 **Testing & Delivery:** JUnit, Testcontainers, Playwright, Vitest, Pytest, Docker, GitHub Actions, Vercel, Firebase
 
 **Earlier work:** C++, ROS, OpenCV
-
-**Links**
-
-<a href="https://jorgefernandes.web.app/landing" target="_blank" rel="noopener noreferrer">Personal Web Site</a>
-
-<a href="https://concertos-aveiro-coimbra.vercel.app/" target="_blank" rel="noopener noreferrer">Palco AV/CB</a>
