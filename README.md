@@ -22,4 +22,6 @@ I design systems with Hexagonal Architecture, Domain Driven Design (DDD), and mo
 
 **Links**
 
-[Portfolio](https://jorgefernandes.web.app/landing) · [Concertos Aveiro & Coimbra](https://concertos-aveiro-coimbra.vercel.app/)
+<a href="https://jorgefernandes.web.app/landing" target="_blank" rel="noopener noreferrer">Personal Web Site</a>
+
+<a href="https://concertos-aveiro-coimbra.vercel.app/" target="_blank" rel="noopener noreferrer">Palco AV/CB</a>
